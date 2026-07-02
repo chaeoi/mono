@@ -1,0 +1,11 @@
+baseURL: ""
+title: Mono
+defaultContentLanguage: zh
+
+params:
+    author: Mono
+  
+markup:
+    goldmark:
+        renderer:
+            unsafe: true

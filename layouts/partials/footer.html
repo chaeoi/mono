@@ -1,0 +1,10 @@
+<div class="site-footer">
+    <script async src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+    <span id="busuanzi_container">
+        访客数: <span id="busuanzi_value_site_uv"></span>
+        |
+        访问量: <span id="busuanzi_value_site_pv"></span>
+    </span>
+	{{- $copy := resources.Get "js/copy.js" }}
+	<script src="{{ $copy.RelPermalink }}"></script>
+</div>
