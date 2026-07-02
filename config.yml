@@ -3,20 +3,20 @@ title: Mono
 defaultContentLanguage: zh
 
 params:
-    author: Mono
-    math: false
+  author: Mono
+  math: true
 
 markup:
-    goldmark:
-        renderer:
-            unsafe: true
-        extensions:
-            passthrough:
-                enable: true
-                delimiters:
-                    block:
-                        - ["$$", "$$"]
-                        - ["\\[", "\\]"]
-                    inline:
-                        - ["$", "$"]
-                        - ["\\(", "\\)"]
+  goldmark:
+    renderer:
+      unsafe: true
+    extensions:
+      passthrough:
+        enable: true
+        delimiters:
+          block:
+            - ["$$", "$$"]
+            - ["\\[", "\\]"]
+          inline:
+            - ["$", "$"]
+            - ["\\(", "\\)"]

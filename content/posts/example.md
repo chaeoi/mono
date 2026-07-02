@@ -29,9 +29,9 @@ math: true
 
 ### 链接与图片
 
-[链接文本](https://example.com)
+[Hugo 官网](https://gohugo.io/)
 
-![图片描述](https://example.com/image.png)
+![Hugo Logo](https://gohugo.io/images/hugo-logo-wide.svg)
 
 ### 代码块
 
