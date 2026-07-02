@@ -4,8 +4,19 @@ defaultContentLanguage: zh
 
 params:
     author: Mono
-  
+    math: false
+
 markup:
     goldmark:
         renderer:
             unsafe: true
+        extensions:
+            passthrough:
+                enable: true
+                delimiters:
+                    block:
+                        - ["$$", "$$"]
+                        - ["\\[", "\\]"]
+                    inline:
+                        - ["$", "$"]
+                        - ["\\(", "\\)"]
