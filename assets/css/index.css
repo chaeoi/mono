@@ -1,5 +1,10 @@
+:root {
+  --font-text: "LXGW WenKai Screen", ui-sans-serif, system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+  --font-mono: "LXGW WenKai Mono Screen", ui-monospace, "SFMono-Regular", Consolas, monospace;
+}
+
 body {
-  font-family: LXGW WenKai Screen;
+  font-family: var(--font-text);
   -webkit-font-smoothing: antialiased;
   margin: 0 20px;
 }
@@ -45,7 +50,7 @@ a:hover {
 
 .markdown-body code {
   padding: 0.2em 0.4em;
-  font-family: LXGW WenKai Screen;
+  font-family: var(--font-mono);
   font-size: 0.9em;
   background-color: #f6f8fa;
   border-radius: 6px;
@@ -73,7 +78,7 @@ a:hover {
 .header-title {
   font-size: 2.8rem;
   margin-top: 32px;
-  font-family: LXGW WenKai Screen;
+  font-family: var(--font-text);
 }
 
 .header-title a {
